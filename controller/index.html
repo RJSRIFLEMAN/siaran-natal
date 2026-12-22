@@ -1,0 +1,17 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Christmas Broadcast Control</title>
+<style>
+body{margin:0;background:#060D21;color:#E8EDF7;font:14px system-ui,sans-serif}
+#app,header{max-width:760px;margin:auto}
+header{position:sticky;top:0;background:#0B1A3C;padding:10px;border-bottom:1px solid #D9A13B}
+button,input,select{font:inherit;color:inherit;background:#112A58;border:1px solid #2B5B9E;border-radius:6px;padding:7px 9px}
+button{cursor:pointer}button:focus-visible{outline:2px solid #FFE49E}
+.row{display:flex;gap:6px;margin-top:6px;align-items:center}.row>.grow{flex:1;min-width:0}
+.on{background:#C43E4B;border-color:#F29B7E}.sel{background:#D9A13B;color:#060D21}
+.li{display:flex;gap:8px;padding:8px;border-bottom:1px solid #112A58;border-left:5px solid;cursor:grab}
+.li.sel{background:#1c3970;color:inherit}.li.live{background:#57213B}
+.li .row button{padding:3px 8px}small{color:#9fb4d8}
+#bar{height:3px;background:#F5C76B;width:0}
+dialog{background:#0B1A3C;color:inherit;border:1px solid #D9A13B;border-radius:10px;width:min(300px,85vw)}
+dialog input:not([type=checkbox]),dialog select{box-sizing:border-box;width:100%;margin:4px 0}
+</style>
+<div id="app"></div><dialog id="dlg"></dialog><script type="module" src="/main.js"></script>
