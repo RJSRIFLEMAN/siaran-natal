@@ -13,6 +13,8 @@ Buka http://localhost:5173/ dan http://localhost:5173/display/ di browser yang s
 - Root Directory: `controller` (proyek 1) dan `display` (proyek 2)
 - Framework: Vite, Build: `npm run build`, Output: `dist`
 - Env: `VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY` (redeploy bila diubah)
+- Jangan commit `node_modules`; Vercel memasang dependensi dari `package-lock.json`.
+- Jika build masih gagal setelah perubahan ini, redeploy dengan cache build dibersihkan.
 
 # OBS
 - Sources > + > Browser: URL display, 1920 x 1080, matikan "Shutdown source when not visible".
